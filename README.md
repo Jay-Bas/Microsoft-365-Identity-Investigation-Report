@@ -2,7 +2,7 @@ Microsoft 365 Identity Investigation
 
 Investigating a password spray, MFA fatigue attack and cloud account takeover in Microsoft Entra ID / Microsoft 365 sign-in and audit logs.
 
-Dataset note: the logs in this repository are synthetic. They were generated for this exercise (with the help of an AI assistant, Claude) and modelled on the fields of real Entra sign-in and audit logs. The company, users and tenant are fictional, and every IP address comes from a reserved documentation range (198.51.100.x, 203.0.113.x, 192.0.2.x), so none of them points at a real system. This is not a real incident and no live Microsoft 365 tenant was investigated. The investigation, analysis and write up are my own work.
+Dataset note: the logs in this repository are synthetic. The company, users and tenant are fictional, and every IP address comes from a reserved documentation range (198.51.100.x, 203.0.113.x, 192.0.2.x), so none of them points at a real system. This is not a real incident and no live Microsoft 365 tenant was investigated. The investigation, analysis and write up are my own work.
 
 Full report: report/M365_Identity_Investigation_Report.pdf
 
